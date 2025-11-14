@@ -8,11 +8,13 @@ import requests
 import argparse
 
 parser = argparse.ArgumentParser(
-    description="R4VEN - Track device location, and IP address, and capture a photo with device details.",
+    description="eaGl3 - Track device location, and IP address, and capture a photo with device details.",
     usage=f"{sys.argv[0]} [-t target] [-p port]"
 )
-parser.add_argument("-t", "--target", nargs="?", help="the target url to send the captured images to", default="http://localhost:8000/image")
-parser.add_argument("-p", "--port", nargs="?", help="port to listen on", default=8000)
+parser.add_argument("-t", "--target", nargs="?",
+                    help="the target url to send the captured images to", default="http://localhost:8000/image")
+parser.add_argument("-p", "--port", nargs="?",
+                    help="port to listen on", default=8000)
 args = parser.parse_args()
 
 if (os.path.exists('image')):
@@ -31,7 +33,7 @@ twitter_url = 'https://spyboy.in/twitter'
 discord = 'https://spyboy.in/Discord'
 website = 'https://spyboy.in/'
 blog = 'https://spyboy.blog/'
-github = 'https://github.com/spyboy-productions/r4ven'
+github = 'https://github.com/spyboy-productions/eaGl3'
 
 VERSION = '1.1.3'
 

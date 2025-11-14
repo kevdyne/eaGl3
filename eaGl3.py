@@ -8,8 +8,9 @@ from banner import print_banners
 from port_forward import run_tunnel, start_port_forwarding, ask_port_forwarding, shutdown_flag, run_flask, args, get_file_data, is_port_available
 
 # Set up logging
-log_file = "r4ven.log"
-logging.basicConfig(filename=log_file, level=logging.INFO, format='%(asctime)s - %(message)s')
+log_file = "eaGl3.log"
+logging.basicConfig(filename=log_file, level=logging.INFO,
+                    format='%(asctime)s - %(message)s')
 
 if sys.stdout.isatty():
     R = '\033[31m'  # Red
@@ -22,6 +23,7 @@ if sys.stdout.isatty():
 else:
     R = G = C = W = Y = M = B = ''
 
+
 def get_user_choice():
     print(f"{B}[~] {C}What would you like to do?{W}\n")
     print(f"{Y}1. {W}Track Target GPS Location")
@@ -29,8 +31,10 @@ def get_user_choice():
     print(f"{Y}3. {W}Fetch Target IP Address")
     print(f"{Y}4. {W}All Of It")
     print(f"\n{M}Note: {W}IP address & Device details available in all the options")
-    choice = input(f"\n{B}[+] {Y}Enter the number corresponding to your choice: {W}")
+    choice = input(
+        f"\n{B}[+] {Y}Enter the number corresponding to your choice: {W}")
     return choice
+
 
 def main():
     print_banners()
@@ -38,12 +42,13 @@ def main():
     log_file_path = os.path.abspath(log_file)
     print(f"{B}[+] {Y}Logs :{W} {log_file_path}\n")
 
-     # Check if port is available
+    # Check if port is available
     if not is_port_available(args.port):
-        print(f"{B}[?] {Y}Port : {W} {args.port} is already in use.{R} Please select another port.", "error")
+        print(
+            f"{B}[?] {Y}Port : {W} {args.port} is already in use.{R} Please select another port.", "error")
         sys.exit(1)
 
-    #print(f"{B}[!] {Y}Port : {W} {args.port} {G} is available.{W}")
+    # print(f"{B}[!] {Y}Port : {W} {args.port} {G} is available.{W}")
     print(f'____________________________________________________________________________\n')
 
     choice = get_user_choice()
@@ -51,7 +56,7 @@ def main():
     if choice not in ['1', '2', '3', '4']:
         print(f"{R}Invalid choice. Exiting.{W}")
         sys.exit(1)
-    
+
     if choice == '1':
         folder_name = 'gps'
     elif choice == '2':
@@ -73,8 +78,10 @@ def main():
         threading.Thread(target=run_tunnel, daemon=True).start()
 
     else:
-        print(f"\n{R}Warning: {W}Port forwarding is necessary for the application to work on other devices.")
-        print(f"{Y}Ensure you set it up using another method like Ngrok, Cloudflare, etc.{W}")
+        print(
+            f"\n{R}Warning: {W}Port forwarding is necessary for the application to work on other devices.")
+        print(
+            f"{Y}Ensure you set it up using another method like Ngrok, Cloudflare, etc.{W}")
 
     # Start Flask server
     start_message = f"{G}[+] {C}Flask server started! Running on {W}http://127.0.0.1:{args.port}/{W}"
@@ -82,6 +89,7 @@ def main():
     logging.info(start_message)
 
     run_flask(folder_name)
+
 
 if __name__ == "__main__":
     main()

@@ -1,13 +1,9 @@
 <h4 align="center"> If you find this GitHub repo useful, please consider giving it a star! ⭐️ </h4> 
 
-<h4 align="center"> 
-  <a href="https://odysee.com/@spyboy:b/R4ven">
-    ▶️ Watch Video - How To Use!
-  </a>
-</h4>
+
 <div align="center">
-  <a href="https://odysee.com/@spyboy:b/R4ven">
-    <img src="https://github.com/spyboy-productions/r4ven/blob/main/snapshots/R4ven_Thumbnail.png" alt="Watch the video" style="width: 100%; max-width: 600px;">
+  <a href="https://odysee.com/@spyboy:b/eaGl3">
+    <img src="https://github.com/spyboy-productions/eaGl3/blob/main/snapshots/eaGl3_Thumbnail.png" alt="Watch the video" style="width: 100%; max-width: 600px;">
   </a>
 </div>
 
@@ -32,14 +28,14 @@
   
 </p>
 
-<img width="100%" align="centre" src="https://github.com/spyboy-productions/r4ven/blob/main/snapshots/dsad.png" />
+<img width="100%" align="centre" src="https://github.com/spyboy-productions/eaGl3/blob/main/snapshots/dsad.png" />
 
 The tool hosts a fake website which uses an iframe to display a legit website and, if the target allows it, it will fetch the Gps location `(latitude and longitude)` of the target, capture multiple pictures of the target along with `IP Address` and `Device Information`.
 
 <h4 align="center"> 🚀 Run Online Free On Google Shell 🚀</h4> 
 
 <p align="center">
-<a href="https://console.cloud.google.com/cloudshell/open?git_repo=https://github.com/spyboy-productions/r4ven&tutorial=README.md"><img src="https://user-images.githubusercontent.com/27065646/92304704-8d146d80-ef80-11ea-8c29-0deaabb1c702.png" alt="Open in Cloud Shell" height="40" ></a>
+<a href="https://console.cloud.google.com/cloudshell/open?git_repo=https://github.com/spyboy-productions/eaGl3&tutorial=README.md"><img src="https://user-images.githubusercontent.com/27065646/92304704-8d146d80-ef80-11ea-8c29-0deaabb1c702.png" alt="Open in Cloud Shell" height="40" ></a>
 
 > [!IMPORTANT]
 > <h4> This tool is a Proof of Concept and is for Educational Purposes Only. </h4> 
@@ -48,7 +44,7 @@ The tool hosts a fake website which uses an iframe to display a legit website an
 > [!CAUTION] 
 > **Please use this responsibly and ethically.**
 > <h4> DISCLAIMER </h4> 
-> It is possible to use R4ven for nefarious purposes. It merely illustrates what adept attackers are capable of. Defenders have a responsibility to consider such attacks and protect their users from them. Using R4ven should only be done with the written permission of the targeted parties for legitimate penetration testing assignments.
+> It is possible to use eaGl3 for nefarious purposes. It merely illustrates what adept attackers are capable of. Defenders have a responsibility to consider such attacks and protect their users from them. Using eaGl3 should only be done with the written permission of the targeted parties for legitimate penetration testing assignments.
 
 ### Key Features:
 
@@ -123,16 +119,16 @@ Requirements:
 ---
 
 ```
-git clone https://github.com/spyboy-productions/r4ven.git
+git clone https://github.com/spyboy-productions/eaGl3.git
 ```
 ```
-cd r4ven
+cd eaGl3
 ```
 ```
 pip3 install -r requirements.txt
 ```
 ```
-python3 r4ven.py
+python3 eaGl3.py
 ```
 
 `NOTE:` If you're not going to use `localhost`
@@ -142,25 +138,25 @@ OR
 
 Please use the `-t` flag to choose a different URL.
 
-Use the following command to make r4ven executable:
+Use the following command to make eaGl3 executable:
 
 ```
-chmod +x r4ven.py
+chmod +x eaGl3.py
 ```
 - To change the Image URL use 
 ```
-python3 r4ven.py [-t target]
+python3 eaGl3.py [-t target]
 ```
 - To change Port
 ```
-python3 r4ven.py [-p port]
+python3 eaGl3.py [-p port]
 ```
 - For Both Image-URL and port
 ```
-python3 r4ven.py [-t target] [-p port]
+python3 eaGl3.py [-t target] [-p port]
 ```
 
-**Example:** `python3 r4ven.py -t https://example.com/r4ven/images -p 8000`
+**Example:** `python3 eaGl3.py -t https://example.com/eaGl3/images -p 8000`
 
 ---
 
@@ -236,10 +232,10 @@ Contributions and feature requests are appreciated. If you encounter any issues 
 
 ### ⭔ Snapshots
 
-<img width="100%" align="centre" src="https://github.com/spyboy-productions/r4ven/blob/main/snapshots/r4ven-snap.png" />
-<img width="100%" align="centre" src="https://github.com/spyboy-productions/r4ven/blob/main/snapshots/sdas.png" />
-<img width="100%" align="centre" src="https://github.com/spyboy-productions/r4ven/blob/main/snapshots/dasdas.png" />
-<img width="100%" align="centre" src="https://github.com/spyboy-productions/r4ven/blob/main/snapshots/image_cap.png" />
-<img width="100%" align="centre" src="https://github.com/spyboy-productions/r4ven/blob/main/snapshots/wdad.png" />
+<img width="100%" align="centre" src="https://github.com/spyboy-productions/eaGl3/blob/main/snapshots/eaGl3-snap.png" />
+<img width="100%" align="centre" src="https://github.com/spyboy-productions/eaGl3/blob/main/snapshots/sdas.png" />
+<img width="100%" align="centre" src="https://github.com/spyboy-productions/eaGl3/blob/main/snapshots/dasdas.png" />
+<img width="100%" align="centre" src="https://github.com/spyboy-productions/eaGl3/blob/main/snapshots/image_cap.png" />
+<img width="100%" align="centre" src="https://github.com/spyboy-productions/eaGl3/blob/main/snapshots/wdad.png" />
 
 <h4 align="center"> If you find this GitHub repo useful, please consider giving it a star! ⭐️ </h4> 

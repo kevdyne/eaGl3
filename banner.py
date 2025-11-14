@@ -1,11 +1,8 @@
 import random
 import sys
 
-twitter_url = 'https://spyboy.in/twitter'
-discord = 'https://spyboy.in/Discord'
-blog = 'https://spyboy.blog/'
-github = 'https://github.com/spyboy-productions/r4ven'
-
+discord = 'kevdyne'
+github = 'https://github.com/kevdyne/eaGl3.git'
 VERSION = '1.1.5'
 
 if sys.stdout.isatty():
@@ -32,7 +29,7 @@ if sys.stdout.isatty():
    ".'.'."{B}=.=.=.=.-,/   \,-{B}.=.=.=.=".{sc}'.'."
      `~.`.{M}`.`.`.`.`.     .'.'.'.'.'.'{sc}.~`
         `~.`` {M}` `{sc}.`.\   /.'{M}.' ' ''{sc}.~`
-   {G}R4ven{sc}   `=.-~~-._ ) ( _.-~~-.=`
+   {G}eaGl3{sc}   `=.-~~-._ ) ( _.-~~-.=`
                     `\ /`
                      ( )
                       Y
@@ -42,18 +39,17 @@ if sys.stdout.isatty():
 else:
     banner = ''
 
+
 def print_banners():
     """
     prints the program banners
     """
     print(f'{R}{banner}{W}')
-    print(f'{G}[+] {C}Version     : {W}{VERSION}')
-    print(f'{G}[+] {C}Created By  : {W}Spyboy')
-    print(f'{G}[+] {C}Twitter     : {W}{twitter_url}')
-    print(f'{G}[+] {C}Discord     : {W}{discord}')
-    print(f'{G}[+] {C}Blog        : {W}{blog}')
-    print(f'{G}[+] {C}Github      : {W}{github}')
+    print(f'{G}[+] {C}Version           : {W}{VERSION}')
+    print(f'{G}[+] {C}Created By        : {W}Kevdyne')
+    print(f'{G}[+] {C}Discord Username  : {W}{discord}')
+    print(f'{G}[+] {C}Github            : {W}{github}')
     print(f'____________________________________________________________________________\n')
 
-    print(f'{B}[~] {R}Note :{G} Track info will be sent to your discord webhook {W}\n')
-    
+    print(
+        f'{B}[~] {R}Note :{G} Track info will be sent to your discord webhook {W}\n')
